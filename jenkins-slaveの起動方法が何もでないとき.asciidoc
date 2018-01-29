@@ -1,0 +1,7 @@
+ssh-slavesプラグインを入れる必要がある
+
+https://plugins.jenkins.io/ssh-slaves
+
+Ansibleではinit.groovyを使えばいい
+
+https://github.com/yoshikyoto/jenkins-ansible-example/blob/master/roles/jenkins/files/InstallPlugin.groovy
